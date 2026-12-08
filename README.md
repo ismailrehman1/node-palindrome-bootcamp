@@ -1,24 +1,9 @@
-# ↔️ Week08 Bootcamp2019a Project: Server Side Palindrome Checker
-
-### Goal: Create a simple web application that uses the fs and http modules to validate if a string is a palindrome server side.
+# Palindrome Checker (Node)
 
 **Live site:** https://palindrome-ismail.onrender.com
 
-### How to submit your code for review:
+Type in a word and a Node server tells you if it reads the same backwards. No Express, no frameworks, just the built-in http and fs modules.
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+The hardest part is the routing, done entirely by hand. Every request gets matched against a list: homepage? CSS file? JS file? Then read the right file off disk and send it back with the correct content type. You really appreciate Express after writing this.
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+Run it with `node server.js`.
